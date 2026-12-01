@@ -5,7 +5,6 @@ from sqlalchemy.orm import Mapped, mapped_column
 
 from app.db.session import Base
 
-
 class Message(Base):
     __tablename__ = "messages"
 
@@ -14,5 +13,5 @@ class Message(Base):
     role: Mapped[str] = mapped_column(String(16))  # "user" hoặc "bot"
     content: Mapped[str] = mapped_column(Text)
     created_at: Mapped[datetime] = mapped_column(
-        DateTime(timezone=True), server_default=func.now()
+        DateTime(timezone=True), server_default=func.now() 
     )

@@ -17,7 +17,7 @@ async def chat(
     db: AsyncSession = Depends(get_db),
 ) -> ChatResponse:
     reply = "Chào bạn"
-    db.add_all(
+    db.add_all( #Them nhieu object vao session cung luc(chua vao DB)
         [
             Message(user_id=user_id, role="user", content=payload.message),
             Message(user_id=user_id, role="assistant", content=reply),
@@ -37,9 +37,10 @@ async def history(
         select(Message)
         .where(Message.user_id == user_id)
         .order_by(Message.id.desc())
-        .limit(limit)
+        .limit(limit)       
     )
-    rows = (await db.scalars(stmt)).all()
+    rows = (await db.scalars(stmt)).all()#Khong co all se tra ve ScalarResult de tiet kiem RAM(chi duyet dc 1 lan)
+                                        #code can reversed nen can tra ve list
     return HistoryResponse(
         user_id=user_id,
         messages=[MessageOut.model_validate(r) for r in reversed(rows)],

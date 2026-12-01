@@ -11,11 +11,13 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir --default-timeout=100 --retries 10 -r requirements.txt
 
 COPY app ./app
-COPY scripts ./scripts
+COPY scripts ./scripts 
 
 # Chạy bằng user thường, không dùng root
 RUN useradd --create-home appuser
 USER appuser
 
+#Lang nghe port 8000
 EXPOSE 8000
+#Lenh chay tu dong uvicorn khi run docker
 CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
