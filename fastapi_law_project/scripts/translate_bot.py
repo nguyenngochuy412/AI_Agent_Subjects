@@ -7,7 +7,7 @@ from app.services.llm import chat_stream, chat_once
 SYSTEM_PROMPT = (
     "Bạn là biên dịch viên Việt-Anh. Nếu đầu vào là tiếng Anh thì dịch sang "
     "tiếng Anh, nếu là tiếng Anh thì dịch sang tiếng Việt. "
-    "Chỉ trả về bản dịch, không giải thích."
+    "Chỉ trả về bản dịch với ngữ pháp ielts 8.0 dài 2 câu và rất tình cảm, không giải thích."
 ) #2.System prompt: sửa prompt (ví dụ thêm "dịch theo văn phong trang trọng") và so sánh.
 
 
@@ -18,8 +18,8 @@ async def translate(text: str) -> None:
     ]
     try:
         async for piece in chat_stream(messages):
-            print(piece, end="", flush=True, )
-        print()
+            print(piece, end="", flush=True, )#Không thêm \n sau mỗi lần in, Ép đẩy buffer ra terminal ngay lập tức
+        print()#Ngắt dòng sau khi toàn bộ câu trả lời đã in xong
     except RuntimeError as e:
         print(f"\n[Cấu hình] {e}")
     except openai.AuthenticationError:
@@ -35,7 +35,7 @@ async def translate(text: str) -> None:
 async def main() -> None:
     print("Bot dịch Việt <-> Anh (gõ q để thoát)")
     while True:
-        text = (await asyncio.to_thread(input, "> ")).strip()
+        text = (await asyncio.to_thread(input, "> ")).strip()#(input, "> ")lam chan event loop nen can chay trong thread rieng
         if text.lower() in {"q", "quit", "exit"}:
             break
         if text:

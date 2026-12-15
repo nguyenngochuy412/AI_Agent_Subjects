@@ -18,14 +18,14 @@ def extract_pdf(path: Path) -> str:
 
 def main(src: str, dst: str) -> None:
     src_path, dst_path = Path(src), Path(dst)
-    suffix = src_path.suffix.lower()
+    suffix = src_path.suffix.lower()#Lấy phần mở rộng (.docx, .pdf) và hạ về chữ thường (để .DOCX hay .Docx đều nhận)
     if suffix == ".docx":
         text = extract_docx(src_path)
     elif suffix == ".pdf":
         text = extract_pdf(src_path)
     else:
         sys.exit("Chỉ hỗ trợ .docx hoặc .pdf")
-    dst_path.parent.mkdir(parents=True, exist_ok=True)
+    dst_path.parent.mkdir(parents=True, exist_ok=True)#Tạo thư mục cha nếu chưa tồn tại
     dst_path.write_text(text, encoding="utf-8")
     print(f"Đã ghi {len(text):,} ký tự vào {dst_path}")
 

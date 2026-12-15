@@ -11,7 +11,7 @@ async def main(user_id: str) -> None:
     async with engine.begin() as conn:
         await conn.run_sync(Base.metadata.create_all)#chay ham run_sync vi create_all la ham cua sync -> chay trong thread pool
 
-    key = generate_api_key()
+    key = generate_api_key()                                                                                
     async with SessionLocal() as db:
         db.add(ApiKey(key_hash=hash_api_key(key), user_id=user_id)) #Them object vao session
         await db.commit() #Ghi that vao database

@@ -274,7 +274,8 @@ Trường hợp vi phạm quy định về thời hạn báo trước quy địn
 a) Thay đổi cơ cấu tổ chức, tổ chức lại lao động;
 b) Thay đổi quy trình, công nghệ, máy móc, thiết bị sản xuất, kinh doanh gắn với ngành, nghề sản xuất, kinh doanh của người sử dụng lao động;
 c) Thay đổi sản phẩm hoặc cơ cấu sản phẩm.
-2. Những trường hợp sau đây được coi là vì lý do kinh tế: Khủng hoảng hoặc suy thoái kinh tế;
+2. Những trường hợp sau đây được coi là vì lý do kinh tế:
+Khủng hoảng hoặc suy thoái kinh tế;
 Thực hiện chính sách, pháp luật của Nhà nước khi cơ cấu lại nền kinh tế hoặc thực hiện cam kết quốc tế.
 3. Trường hợp thay đổi cơ cấu, công nghệ mà ảnh hưởng đến việc làm của nhiều người lao động thì người sử dụng lao động phải xây dựng và thực hiện phương án sử dụng lao động theo quy định tại Điều 44 của Bộ luật này; trường hợp có chỗ làm việc mới thì ưu tiên đào tạo lại người lao động để tiếp tục sử dụng.
 4. Trong trường hợp vì lý do kinh tế mà nhiều người lao động có nguy cơ mất việc làm, phải thôi việc thì người sử dụng lao động phải xây dựng và thực hiện phương án sử dụng lao động theo quy định tại Điều 44 của Bộ luật này.
@@ -426,8 +427,7 @@ a) Tình hình sản xuất, kinh doanh của người sử dụng lao động;
 b) Việc thực hiện hợp đồng lao động, thỏa ước lao động tập thể, nội quy lao động, quy chế và cam kết, thỏa thuận khác tại nơi làm việc;
 c) Điều kiện làm việc;
 d) Yêu cầu của người lao động, tổ chức đại diện người lao động đối với người sử dụng lao động;
-đ) Yêu cầu của người sử dụng lao động đối với người lao động, tổ chức đại
-diện người lao động;
+đ) Yêu cầu của người sử dụng lao động đối với người lao động, tổ chức đại diện người lao động;
 e) Nội dung khác mà một hoặc các bên quan tâm.
 Mục 2. THƯƠNG LƯỢNG TẬP THỂ
 Điều 65. Thương lượng tập thể
@@ -544,7 +544,8 @@ Khi thỏa ước lao động tập thể hết hạn mà các bên vẫn tiếp
 a) Toàn bộ nội dung thỏa ước lao động tập thể vi phạm pháp luật;
 b) Người ký kết không đúng thẩm quyền;
 c) Không tuân thủ đúng quy trình thương lượng, ký kết thỏa ước lao động tập thể.
-Điều 87. Thẩm quyền tuyên bố thỏa ước lao động tập thể vô hiệu Tòa án nhân dân có quyền tuyên bố thỏa ước lao động tập thể vô hiệu.
+Điều 87. Thẩm quyền tuyên bố thỏa ước lao động tập thể vô hiệu
+Tòa án nhân dân có quyền tuyên bố thỏa ước lao động tập thể vô hiệu.
 Điều 88. Xử lý thỏa ước lao động tập thể vô hiệu
 Khi thỏa ước lao động tập thể bị tuyên bố vô hiệu thì quyền, nghĩa vụ và lợi ích của các bên ghi trong thỏa ước lao động tập thể tương ứng với toàn bộ hoặc phần bị tuyên bố vô hiệu được giải quyết theo quy định của pháp luật và các thỏa thuận hợp pháp trong hợp đồng lao động.
 Điều 89. Chi phí thương lượng, ký kết thỏa ước lao động tập thể
@@ -755,7 +756,7 @@ Hình thức xử lý kỷ luật sa thải được người sử dụng lao đ
 1. Người lao động có hành vi trộm cắp, tham ô, đánh bạc, cố ý gây thương tích, sử dụng ma tuý tại nơi làm việc;
 2. Người lao động có hành vi tiết lộ bí mật kinh doanh, bí mật công nghệ, xâm phạm quyền sở hữu trí tuệ của người sử dụng lao động, có hành vi gây thiệt hại nghiêm trọng hoặc đe dọa gây thiệt hại đặc biệt nghiêm trọng về tài sản, lợi ích của người sử dụng lao động hoặc quấy rối tình dục tại nơi làm việc được quy định trong nội quy lao động;
 3. Người lao động bị xử lý kỷ luật kéo dài thời hạn nâng lương hoặc cách chức mà tái phạm trong thời gian chưa xóa kỷ luật. Tái phạm là trường hợp người lao động lặp lại hành vi vi phạm đã bị xử lý kỷ luật mà chưa được xóa kỷ luật theo quy định tại Điều 126 của Bộ luật này;
-4. Người lao động tự ý bỏ việc 05 ngày cộng dồn trong thời hạn 30 ngàyhoặc 20 ngày cộng dồn trong thời hạn 365 ngày tính từ ngày đầu tiên tự ý bỏ việc mà không có lý do chính đáng.
+4. Người lao động tự ý bỏ việc 05 ngày cộng dồn trong thời hạn 30 ngày hoặc 20 ngày cộng dồn trong thời hạn 365 ngày tính từ ngày đầu tiên tự ý bỏ việc mà không có lý do chính đáng.
 Trường hợp được coi là có lý do chính đáng bao gồm thiên tai, hỏa hoạn, bản thân, thân nhân bị ốm có xác nhận của cơ sở khám bệnh, chữa bệnh có thẩm quyền và trường hợp khác được quy định trong nội quy lao động.
 Điều 126. Xóa kỷ luật, giảm thời hạn chấp hành kỷ luật lao động
 1. Người lao động bị khiển trách sau 03 tháng hoặc bị xử lý kỷ luật kéo dài thời hạn nâng lương sau 06 tháng hoặc bị xử lý kỷ luật cách chức sau 03 năm kể từ ngày bị xử lý, nếu không tiếp tục vi phạm kỷ luật lao động thì đương nhiên được xóa kỷ luật.
@@ -837,7 +838,7 @@ Mục 1. LAO ĐỘNG CHƯA THÀNH NIÊN
 Điều 143. Lao động chưa thành niên
 1. Lao động chưa thành niên là người lao động chưa đủ 18 tuổi.
 2. Người từ đủ 15 tuổi đến chưa đủ 18 tuổi không được làm công việc hoặc làm việc ở nơi làm việc quy định tại Điều 147 của Bộ luật này.
-3. Người từ đủ 13 tuổi đến chưa đủ 15 tuổi chỉ được làm công việc nhẹ theo danh mục do Bộ trưởng Bộ Lao động – Thương binh và Xã hội ban hành.
+3. Người từ đủ 13 tuổi đến chưa đủ 15 tuổi chỉ được làm công việc nhẹ theo danh mục do Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành.
 4. Người chưa đủ 13 tuổi chỉ được làm các công việc theo quy định tại khoản 3 Điều 145 của Bộ luật này.
 Điều 144. Nguyên tắc sử dụng lao động chưa thành niên
 1. Lao động chưa thành niên chỉ được làm công việc phù hợp với sức khỏe để bảo đảm sự phát triển thể lực, trí lực, nhân cách.
@@ -1334,11 +1335,3 @@ b) Bãi bỏ khoản 2 Điều 32.
 Bộ luật Lao động số 10/2012/QH13 hết hiệu lực thi hành kể từ ngày Bộ luật này có hiệu lực.
 2. Kể từ ngày Bộ luật này có hiệu lực thi hành, hợp đồng lao động, thỏa ước lao động tập thể, các thỏa thuận hợp pháp đã giao kết có nội dung không trái hoặc bảo đảm cho người lao động có quyền và điều kiện thuận lợi hơn so với quy định của Bộ luật này được tiếp tục thực hiện, trừ trường hợp các bên có thỏa thuận về việc sửa đổi, bổ sung để phù hợp và để áp dụng quy định của Bộ luật này.
 3. Chế độ lao động đối với cán bộ, công chức, viên chức, người thuộc lực lượng Quân đội nhân dân, Công an nhân dân, tổ chức xã hội, xã viên hợp tác xã, người làm việc không có quan hệ lao động do các văn bản pháp luật khác quy định nhưng tùy từng đối tượng mà được áp dụng một số quy định trong Bộ luật này.
-Luật Công nghiệp công nghệ số số 71/2025/QH15 có căn cứ ban hành như sau:
-“Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
-Quốc hội ban hành Luật Công nghiệp công nghệ số.”.
-Khoản này được bổ sung theo quy định tại khoản 4 Điều 49 của Luật Công nghiệp công nghệ số số 71/2025/QH15, có hiệu lực kể từ ngày 01 tháng 01 năm 2026.
-Điều 50 của Luật Công nghiệp công nghệ số số 71/2025/QH15, có hiệu lực kể từ ngày 01 tháng 01 năm 2026 quy định như sau: “Điều 50. Hiệu lực thi hành
-1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026, trừ trường hợp quy định tại khoản 2 Điều này.
-2. Các điều 11, 28 và 29 của Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025.
-3. Trường hợp có quy định khác nhau về cùng một vấn đề giữa Luật này với luật, nghị quyết khác của Quốc hội thì áp dụng quy định của Luật này. Trừ trường hợp văn bản quy phạm pháp luật khác có quy định cơ chế, chính sách ưu đãi hoặc thuận lợi hơn Luật này thì đối tượng được ưu đãi được áp dụng mức ưu đãi có lợi nhất.”.
